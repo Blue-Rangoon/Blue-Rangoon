@@ -86,7 +86,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 | [Smart Delivery Route Planner AI](https://github.com/Blue-Rangoon/Smart-Delivery-Route-Planner-AI) | AI-powered delivery route optimization | Flask, JavaScript, SQLite | ⭐ |
 | [Modern OSINT Tool Dashboard](https://github.com/Blue-Rangoon/The-Evidence-Room-OSINT) | Open-Source OSINT and tracking dashboard | HTML5, CSS3, JavaScript, Flask | ⭐ |
 | [Speed Type Test](https://github.com/Blue-Rangoon/Flask-WPM-Typing-Program) | Speed typing test and WPM counter | Flask, HTML5, CSS3, JS | ⭐ |
-| [Crypto Portfolio Dashboard](https://github.com/Blue-Rangoon/Crypto-Portfolio-Dashboard) | Real-time crypto portfolio tracker | Spring Boot, HTML, JS | ⭐ |
+| [ASCII Art Generator](https://github.com/Blue-Rangoon/ASCII-Art-Generator) | ASCII Art Generator Tool | Flask, HTML, JS | ⭐ |
 
 ---
 
