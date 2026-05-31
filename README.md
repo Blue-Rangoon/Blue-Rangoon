@@ -16,6 +16,10 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 [![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Blue_Rangoon)
 
 
+## 🎖️ Badges
+
+[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FBlue-Rangoon&style=for-the-badge)](https://rankistan.dev)
+
 # 💻 Skill Stack:
 
 - Programming Languages
