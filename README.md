@@ -18,8 +18,9 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 ## 🎖️ Badges
 
-[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FBlue-Rangoon&style=for-the-badge)](https://rankistan.dev)
 [![whoamilab](https://lab.whoamitang.com/badge/leoinblue1.png)](https://lab.whoamitang.com/user/leoinblue1)
+[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FBlue-Rangoon&style=for-the-badge)](https://rankistan.dev)
+
 
 # 💻 Skill Stack:
 
