@@ -46,7 +46,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Tools & Resources
 <p align="left">
-<img src="https://skillicons.dev/icons?i=github,git,vscode,anaconda,androidstudio"/>
+<img src="https://skillicons.dev/icons?i=github,git,vscode,anaconda,androidstudio,codepen"/>
 </p>
 
 - Operating Systems
