@@ -51,7 +51,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Operating Systems
 <p align="left">
-<img src="https://skillicons.dev/icons?i=windows, linux, ubuntu"/>
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu"/>
 </p>
 
 
