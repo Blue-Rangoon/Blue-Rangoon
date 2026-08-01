@@ -39,10 +39,21 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 <img src="https://skillicons.dev/icons?i=ps,ai,figma"/>
 </p>
 
+- Cybersecurity & Opsec
+<p align="left">
+<img src="https://skillicons.dev/icons?i=kali"/>
+</p>
+
 - Tools & Resources
 <p align="left">
-<img src="https://skillicons.dev/icons?i=github,git,vscode,anaconda"/>
+<img src="https://skillicons.dev/icons?i=github,git,vscode,anaconda,androidstudio"/>
 </p>
+
+- Operating Systems
+<p align="left">
+<img src="https://skillicons.dev/icons?i=windows, linux, ubuntu"/>
+</p>
+
 
 ## 📊 GitHub Analytics
 
