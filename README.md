@@ -31,7 +31,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Frameworks
 <p align="left">
-<img src="https://skillicons.dev/icons?i=flask,spring,react,vite,nodejs,flutter,bootstrap"/>
+<img src="https://skillicons.dev/icons?i=flask,spring,react,vite,nodejs,nextjs,flutter,bootstrap"/>
 </p>
 
 - Graphics & UI/UX
