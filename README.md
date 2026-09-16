@@ -26,7 +26,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Programming Languages
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,py,java,dart,kotlin,mysql,firebase,mongodb,ts"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,py,java,scala,kotlin,mysql,firebase,mongodb,ts"/>
 </p>
 
 - Frameworks
