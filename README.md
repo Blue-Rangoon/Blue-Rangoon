@@ -99,7 +99,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 | Project | Description | Tech Stack | Stars |
 |---------|-------------|------------|-------|
-| [Karachi Crime Analysis ML Model](https://github.com/Blue-Rangoon/Karachi-Crime-Analysis-ML-Model) | Karachi Crime Analysis and Prediction Dashboard | Typescript, HTML5, JS | ⭐ |
+| [Karachi Crime Analysis ML Model](https://github.com/Blue-Rangoon/Karachi-Crime-Analysis-ML-Model) | Karachi Crime Analysis and Prediction Dashboard | Flask, FastAPI, HTML5, CSS3, JS Vanilla | ⭐ |
 | [Smart Delivery Route Planner AI](https://github.com/Blue-Rangoon/Smart-Delivery-Route-Planner-AI) | AI-powered delivery route optimization | Flask, JavaScript, SQLite | ⭐ |
 | [CyberAtlas Tool Directory](https://github.com/Blue-Rangoon/CyberAtlas-Tool-Directory) | Open-Source OSINT, Pentesting and CyberSecurity toolkit | Typescript, Vite | ⭐ |
 | [Poly Ops Tactical Shooter Game](https://github.com/Blue-Rangoon/Poly-Ops-Tactical-Shooter) | Low poly browser based FPS game | Typescript, HTML5, JS | ⭐ |
