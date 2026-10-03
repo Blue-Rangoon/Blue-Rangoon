@@ -99,11 +99,11 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 | Project | Description | Tech Stack | Stars |
 |---------|-------------|------------|-------|
-| [Poly Ops Tactical Shooter Game](https://github.com/Blue-Rangoon/Poly-Ops-Tactical-Shooter) | Low poly browser based FPS game | Typescript, HTML5, JS | ⭐ |
+| [Karachi Crime Analysis ML Model](https://github.com/Blue-Rangoon/Karachi-Crime-Analysis-ML-Model) | Karachi Crime Analysis and Prediction Dashboard | Typescript, HTML5, JS | ⭐ |
 | [Smart Delivery Route Planner AI](https://github.com/Blue-Rangoon/Smart-Delivery-Route-Planner-AI) | AI-powered delivery route optimization | Flask, JavaScript, SQLite | ⭐ |
-| [Modern OSINT Tool Dashboard](https://github.com/Blue-Rangoon/The-Evidence-Room-OSINT) | Open-Source OSINT and tracking dashboard | HTML5, CSS3, JavaScript, Flask | ⭐ |
-| [Speed Type Test](https://github.com/Blue-Rangoon/Flask-WPM-Typing-Program) | Speed typing test and WPM counter | Flask, HTML5, CSS3, JS | ⭐ |
-| [ASCII Art Generator](https://github.com/Blue-Rangoon/ASCII-Art-Generator) | ASCII Art Generator Tool | Flask, HTML, JS | ⭐ |
+| [CyberAtlas Tool Directory](https://github.com/Blue-Rangoon/CyberAtlas-Tool-Directory) | Open-Source OSINT, Pentesting and CyberSecurity toolkit | Typescript, Vite | ⭐ |
+| [Poly Ops Tactical Shooter Game](https://github.com/Blue-Rangoon/Poly-Ops-Tactical-Shooter) | Low poly browser based FPS game | Typescript, HTML5, JS | ⭐ |
+| [Krypton Core](https://github.com/Blue-Rangoon/Krypton-Core) | Single Cycle 32 bit processor core on RISC-V ISA | Scala | ⭐ |
 
 ---
 
