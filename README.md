@@ -23,7 +23,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 ## 🏆 Achievements
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/Blue-Rangoon?achievement=pull-shark&tab=achievements">
     <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="75" alt="Pull Shark" title="Pull Shark - Opened pull requests that have been merged" />
   </a>
