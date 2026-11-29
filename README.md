@@ -24,13 +24,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 ## 🏆 Achievements
 
 <p align="left">
-  <a href="https://github.com/Blue-Rangoon?achievement=pull-shark&tab=achievements">
-    <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="75" alt="Pull Shark" title="Pull Shark - Opened pull requests that have been merged" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Blue-Rangoon?achievement=quickdraw&tab=achievements">
-    <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="75" alt="Quickdraw" title="Quickdraw - Closed an issue or pull request within 5 minutes of opening" />
-  </a>
+  <a href="https://github.com/Blue-Rangoon?achievement=pull-shark&tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="75" alt="Pull Shark" title="Pull Shark - Opened pull requests that have been merged" /></a><a href="https://github.com/Blue-Rangoon?achievement=quickdraw&tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="75" alt="Quickdraw" title="Quickdraw - Closed an issue or pull request within 5 minutes of opening" /></a>
 </p>
 
 # 💻 Skill Stack:
