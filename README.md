@@ -21,6 +21,17 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 [![whoamilab](https://lab.whoamitang.com/badge/leoinblue1.png)](https://lab.whoamitang.com/user/leoinblue1)
 [![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FBlue-Rangoon&style=for-the-badge)](https://rankistan.dev)
 
+## 🏆 Achievements
+
+<p align="center">
+  <a href="https://github.com/Blue-Rangoon?achievement=pull-shark&tab=achievements">
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="75" alt="Pull Shark" title="Pull Shark - Opened pull requests that have been merged" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Blue-Rangoon?achievement=quickdraw&tab=achievements">
+    <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="75" alt="Quickdraw" title="Quickdraw - Closed an issue or pull request within 5 minutes of opening" />
+  </a>
+</p>
 
 # 💻 Skill Stack:
 
