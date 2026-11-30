@@ -31,7 +31,7 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Programming Languages
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,py,java,c,scala,kotlin,mysql,sqlite,ts,bash"/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,py,java,c,scala,kotlin,mysql,sqlite,ts,bash"/>
 </p>
 
 - Frameworks
