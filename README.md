@@ -31,12 +31,12 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Programming Languages
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,py,java,c,scala,kotlin,mysql,sqlite,firebase,mongodb,ts,bash"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,py,java,c,scala,kotlin,mysql,sqlite,ts,bash"/>
 </p>
 
 - Frameworks
 <p align="left">
-<img src="https://skillicons.dev/icons?i=flask,spring,react,vite,nodejs,nextjs,flutter,bootstrap,qt"/>
+<img src="https://skillicons.dev/icons?i=flask,spring,react,vite,nodejs,nextjs,flutter,firebase,mongodb,bootstrap,qt"/>
 </p>
 
 - Graphics & UI/UX
