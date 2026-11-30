@@ -31,12 +31,12 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Programming Languages
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,py,java,scala,kotlin,mysql,firebase,mongodb,ts"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,py,java,c,scala,kotlin,mysql,sqlite,firebase,mongodb,ts"/>
 </p>
 
 - Frameworks
 <p align="left">
-<img src="https://skillicons.dev/icons?i=flask,spring,react,vite,nodejs,nextjs,flutter,bootstrap"/>
+<img src="https://skillicons.dev/icons?i=flask,spring,react,vite,nodejs,nextjs,flutter,bootstrap,qt"/>
 </p>
 
 - Graphics & UI/UX
@@ -51,7 +51,12 @@ Hi, I’m Saad. I’m a full-stack developer focused on building clean, reliable
 
 - Tools & Resources
 <p align="left">
-<img src="https://skillicons.dev/icons?i=github,git,vscode,anaconda,androidstudio,codepen"/>
+<img src="https://skillicons.dev/icons?i=github,git,githubactions,vscode,anaconda,androidstudio,codepen,postman"/>
+</p>
+
+- DevOps & Cloud
+<p align="left">
+<img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,jenkins"
 </p>
 
 - Operating Systems
